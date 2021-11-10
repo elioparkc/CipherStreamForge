@@ -6,22 +6,11 @@ import argparse
 from dataclasses import asdict
 from typing import List
 
+from .catalog import detail_options, palette_options
 from .generator import forge_cipher_note
 
-PALETTE = [
-    "Tidal Chalk",
-    "Iron Meridian",
-    "Quartz Ember",
-    "Plasma Ledger",
-]
-
-DETAILS = [
-    "waveguide",
-    "loom",
-    "archive",
-    "relic",
-    "journal",
-]
+PALETTE = palette_options()
+DETAILS = detail_options()
 
 
 def parse_args(args: List[str] | None = None) -> argparse.Namespace:
