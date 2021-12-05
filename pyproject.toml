@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cipherstreamforge"
+version = "0.1.0"
+description = "Lightweight generator for handcrafted cipher stream notes."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.authors]
+name = "elioparkc"
+email = "vykhlniti1493@outlook.com"
+
+[project.scripts]
+cipherstreamforge = "src.cli:run_cli"
