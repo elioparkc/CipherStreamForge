@@ -12,5 +12,12 @@
     "stave",
     "pylon",
     "mariner"
+  ],
+  "moods": [
+    "steadfast",
+    "curious",
+    "resonant",
+    "glow",
+    "watchful"
   ]
 }

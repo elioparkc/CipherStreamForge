@@ -24,6 +24,14 @@ DEFAULT_DETAILS = (
     "journal",
 )
 
+DEFAULT_MOODS = (
+    "steady",
+    "curious",
+    "resonant",
+    "glow",
+    "watchful",
+)
+
 
 def _load_lexicon() -> dict[str, Sequence[str]]:
     try:
@@ -41,3 +49,7 @@ def palette_options() -> Sequence[str]:
 
 def detail_options() -> Sequence[str]:
     return _load_lexicon().get("details", DEFAULT_DETAILS)
+
+
+def mood_options() -> Sequence[str]:
+    return _load_lexicon().get("moods", DEFAULT_MOODS)

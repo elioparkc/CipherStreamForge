@@ -14,9 +14,20 @@ class StreamBatch:
     notes: tuple[CipherNote, ...]
 
 
-def compose_batch(seed: int, count: int, palette: Sequence[str], detail: Sequence[str]) -> StreamBatch:
+def compose_batch(
+    seed: int,
+    count: int,
+    palette: Sequence[str],
+    detail: Sequence[str],
+    mood: Sequence[str],
+) -> StreamBatch:
     notes = tuple(
-        forge_cipher_note(stream_id=seed + index, palette=palette, detail=detail)
+        forge_cipher_note(
+            stream_id=seed + index,
+            palette=palette,
+            detail=detail,
+            mood_palette=mood,
+        )
         for index in range(count)
     )
     return StreamBatch(seed=seed, notes=notes)
