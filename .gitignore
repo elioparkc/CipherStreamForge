@@ -1,17 +1,21 @@
-# Standard python artifacts
-__pycache__/
-*.pyc
-
-# IDE helpers
-.vscode/
-.idea/
-
 # Local config
 .env
 
 # Project instructions
 AGENTS.md
 
+# Standard python artifacts
+*.pyc
+__pycache__/
+
+# IDE helpers
+.vscode/
+.idea/
+
 # Build artifacts
 dist/
 build/
+
+# Generated output
+exports/
+*.log
